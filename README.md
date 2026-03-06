@@ -2,6 +2,8 @@
 
 A modern, responsive web application that provides detailed movie insights, audience sentiment analysis, and reviews powered by artificial intelligence. Built with Next.js 14, TypeScript, and Tailwind CSS.
 
+🔗 **Live Demo:** [https://movie-insight-builder.onrender.com/](https://movie-insight-builder.onrender.com/)
+
 ![Movie Insight Builder](https://img.shields.io/badge/Next.js-14-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38B2AC?logo=tailwind-css)
@@ -200,20 +202,4 @@ Analyzes sentiment from reviews using AI.
 3. **Review Simulation**: Since IMDb doesn't provide a public review API, reviews are contextually generated for demonstration
 4. **OpenAI Optional**: App works without OpenAI using fallback analysis
 
-## Deployment
 
-### Deploy to Vercel (Recommended)
-
-1. Push your code to GitHub
-2. Import your repository on [Vercel](https://vercel.com/new)
-3. Add environment variables in Vercel dashboard
-4. Deploy!
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
-
-### Environment Variables for Deployment
-
-Set these in your deployment platform:
-
-- `OMDB_API_KEY` - Your OMDB API key
-- `OPENAI_API_KEY` - Your OpenAI API key (optional)
